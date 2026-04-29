@@ -1,1 +1,2 @@
-# My First Git Edited on GitHub.
+# My First Git
+Edited on GitHub.
